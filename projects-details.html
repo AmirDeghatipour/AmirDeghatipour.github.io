@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research &amp; Project Details — Amir Deghatipour</title>
+  <meta name="description" content="Read about methods, tools, and findings from Amir Deghatipour’s projects in ultra-low-field MRI enhancement, chest CT classification, and IVH prediction.">
+  <link rel="canonical" href="https://amirdeghatipour.github.io/projects-details.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Amir Deghatipour | Personal Website">
+  <meta property="og:description" content="Read about methods, tools, and findings from Amir Deghatipour’s projects in ultra-low-field MRI enhancement, chest CT classification, and IVH prediction.">
+  <meta property="og:url" content="https://amirdeghatipour.github.io/projects-details.html">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://amirdeghatipour.github.io/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Amir Deghatipour — AI Researcher in Medical Imaging and Healthcare">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://amirdeghatipour.github.io/assets/img/og-image.png">
+  <meta name="author" content="Amir Deghatipour">
+  <meta name="theme-color" content="#faf6f1">
+  <link rel="icon" href="assets/img/icons/favicon/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="icon" href="assets/img/icons/favicon/favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="assets/img/icons/favicon/favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" href="assets/img/icons/favicon/apple-touch-icon.png" sizes="180x180">
+  <link rel="preload" href="assets/fonts/archivo-black-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try{var t=localStorage.getItem("theme-v3");if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <link rel="stylesheet" href="assets/css/style.css?v=5">
+</head>
+<!-- data-nav keeps the "Research & Projects" tab highlighted in the menu on this page -->
+<body data-nav="projects">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="site-header"></header>
+  <!-- Shown only when JavaScript is off (the normal menu is built by main.js from config.js) -->
+  <noscript>
+    <nav class="nojs-nav" aria-label="Main menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Research &amp; Projects</a>
+      <a href="publications.html">Publications</a>
+      <a href="skills.html">Skills &amp; Qualifications</a>
+      <a href="contact.html">Contact</a>
+      <a href="assets/docs/Amir_Deghatipour_CV.pdf" download="Amir_Deghatipour_CV.pdf">CV</a>
+    </nav>
+  </noscript>
+
+
+  <main id="main">
+    <!-- Shortcuts to the sections of this page (side dots on desktop, tab bar on mobile). main.js highlights the current one. -->
+    <nav class="toc" aria-label="On this page">
+      <a href="#ulf"><span>ULF MRI Enhancement</span></a>
+      <a href="#chest"><span>Chest Cancer Classification</span></a>
+      <a href="#ivh"><span>IVH Prediction</span></a>
+    </nav>
+
+    <section class="stage">
+      <div class="wrap">
+        <h1 class="giant" data-fit=".96">Details of<br>Research and Projects</h1>
+        <p class="stage-sub">You can view the details of each research project and ongoing work here.</p>
+      </div>
+    </section>
+
+    <!-- Project detail page. Sections are panels: copy / delete / reorder <section class="panel ..."> blocks.
+         Panel colors: p-teal | p-tan | p-taupe | p-sand | p-orange | p-amber | p-ink -->
+    <div class="stack">
+
+      <!-- ULF MRI Enhancement -->
+      <section class="panel p-sand" id="ulf">
+        <div class="wrap">
+          <a class="pill pill--ghost back-link" href="projects.html"><span aria-hidden="true">←</span> Back to Research &amp; Projects</a>
+          <h2 class="panel-title">Ultra-Low-Field MRI Enhancement</h2>
+          <div class="split">
+            <div>
+              <p class="panel-text">
+                Developing lightweight unsupervised deep learning approaches to improve ultra-low-field (ULF) MRI image quality under limited data,
+                 computational resources, and reference availability.
+                </p>
+              <p class="panel-text">
+                This research began in the <strong>RISE-MICCAI Mentorship Program</strong> (Oct 2025 – Oct 2026) under the mentorship of 
+                <strong>Dr. Ernest (Khashayar) Namdar</strong> (University of Toronto). 
+                The program has ended; I continue the work independently, with ongoing collaboration with Dr. Namdar.
+              </p>
+            </div>
+
+            <!-- Quick facts. Status color: s-green | s-blue | s-purple | s-amber | s-red | s-teal | s-pink | s-gray -->
+            <ul class="rows facts">
+                <li><span class="n">Status</span><span class="status s-green">Ongoing</span></li>
+                <li><span class="n">Type</span>Research project</li>
+                <li><span class="n">Period</span>2025 – Present</li>
+                <li><span class="n">Role</span>Researcher</li>
+                <li><span class="n">Tools and Methods</span>Python, PyTorch, Implicit Neural Representations, Unsupervised Learning</li>
+            </ul>
+          </div>
+
+            <!-- Background-->
+            <div class="sec">
+              <h3 class="sec-title">Background</h3>
+              <p class="panel-text-full">
+                ULF MRI can improve access to medical imaging in resource-constrained settings. 
+                However, low signal-to-noise ratio and limited image quality remain major challenges. Existing deep learning approaches often 
+                depend on paired reference images and substantial computational resources.</p>
+            </div>
+            
+            <!-- Methods -->
+            <div class="sec">
+              <h3 class="sec-title">Current Focus</h3>
+              <p class="panel-text-full">The project is at an early experimental stage and follows two connected directions:</p>
+              <ul class="bullets">
+                <li><strong>Lightweight unsupervised enhancement of 3D ULF MRI</strong> without the need for paired high-field images.</li>
+                <li><strong>Zero-shot, hash-based implicit neural representations (INRs)</strong>, studied for anatomical preservation and computational efficiency.</li>
+              </ul>
+              <br>
+              <p class="panel-text-full"><strong>Dataset:</strong> Publicly available open-source ULF MRI volumes (selection in progress).</p>
+              <p class="panel-text-full"><strong>Methods:</strong> Hash-based INRs and unsupervised optimization.</p>
+              <p class="panel-text-full"><strong>Evaluation:</strong> Image quality, anatomical consistency, and computational efficiency.</p>
+            </div>  
+
+            <!-- 5) Highlights -->
+            <div class="sec">
+              <h3 class="sec-title">Highlights</h3>
+              <ul class="bullets">
+                <li>Targets enhancement without paired high-field references.</li>
+                <li>Aims to preserve anatomical detail during enhancement.</li>
+                <li>Focuses on computationally efficient methods for resource-constrained settings.</li>
+              </ul>
+              <p class="panel-text-full">
+                <strong>Note:</strong> Progress was interrupted for several months in 2026 due to limited internet access.
+              </p>
+            </div>
+
+
+          
+        </div>
+      </section>
+
+      <!-- Chest Cancer Classification -->
+      <section class="panel p-taupe" id="chest">
+        <div class="wrap">
+        
+
+          <h2 class="panel-title">Chest Cancer Classification</h2>
+          <div class="split">
+            <div>
+              <p class="panel-text">
+                Implemented an end-to-end deep learning pipeline for chest CT image classification using VGG16, 
+                with experiment tracking and a Streamlit demo application.</p>
+              <p class="panel-text">This is a personal engineering project and not a clinical tool.</p>
+            </div>
+
+            <!-- Quick facts. Status color: s-green | s-blue | s-purple | s-amber | s-red | s-teal | s-pink | s-gray -->
+            <ul class="rows facts">
+              <li><span class="n">Status</span><span class="status s-gray">Completed</span></li>
+              <li><span class="n">Type</span>Personal project</li>
+              <li><span class="n">Period</span>2025</li>
+              <li><span class="n">Role</span>Independent Researcher</li>
+              <li><span class="n">Tools</span>Python, VGG16, DVC, MLflow, Optuna, Streamlit</li>
+            </ul>
+          </div>
+
+          
+            <!-- Methods -->
+            <div class="sec">
+              <h3 class="sec-title">What I Did</h3>
+              <ul class="bullets">
+                <li><strong>Data &amp; preprocessing:</strong> Implemented automated dataset downloading, extraction, and preparation.</li>
+                <li><strong>Model:</strong> Applied transfer learning using a customized VGG16 architecture for binary classification.</li>
+                <li><strong>Experiment tracking &amp; MLOps:</strong> Integrated DVC for pipeline reproducibility, MLflow and TensorBoard for experiment tracking, and Optuna for hyperparameter optimization.</li>
+                <li><strong>Demo app:</strong> Developed a Streamlit interface for uploading CT images and viewing model predictions.</li>
+                <li><strong>Next Steps:</strong> Broader tuning and evaluation on independent datasets.</li>
+              </ul>
+              <br>
+              <p class="panel-text">Link: <a href="https://github.com/AmirDeghatipour/chest-cancer-classification" target="_blank" rel="noopener">Source code on GitHub.</a></p>
+            </div>
+
+        </div>
+      </section>
+
+      <!-- IVH Prediction -->
+      <section class="panel p-tan" id="ivh">
+        <div class="wrap">
+        
+
+          <h2 class="panel-title">IVH Prediction in Preterm Infants</h2>
+          <div class="split">
+            <div>
+              <p class="panel-text">
+                Developed a clinical decision support system for early prediction of severe IVH in preterm infants.</p>
+            </div>
+
+            <!-- Quick facts. Status color: s-green | s-blue | s-purple | s-amber | s-red | s-teal | s-pink | s-gray -->
+            <ul class="rows facts">
+              <li><span class="n">Status</span><span class="status s-gray">Completed</span></li>
+              <li><span class="n">Type</span>M.Sc. thesis</li>
+              <li><span class="n">Period</span>2019 – 2020</li>
+              <li><span class="n">Institution</span>Tehran University of Medical Sciences</li>
+              <li><span class="n">Role</span>Researcher and developer</li>
+              <li><span class="n">Tools</span>Python, Scikit-learn, Qt</li>
+            </ul>
+          </div>
+
+            <!-- Background-->
+            <div class="sec">
+              <h3 class="sec-title">Background</h3>
+              <p class="panel-text-full">
+                Severe IVH (grades 3–4) is a serious complication in preterm infants that can lead to 
+                long-term neurological consequences. Early identification of high-risk infants can support clinical decision-making, 
+                particularly in healthcare settings where routine cranial ultrasound screening is not always available.
+              </p>
+            </div>
+            
+            <!-- Methods -->
+            <div class="sec">
+              <h3 class="sec-title">What I Did</h3>
+              <p class="panel-text-full">
+                Developed an end-to-end clinical prediction system using data from a small neonatal registry (2016–2019). 
+                Compared four machine learning algorithms: Logistic Regression, 
+                Artificial Neural Network (ANN), Support Vector Machine (SVM), and XGBoost. Also designed a desktop-based 
+                decision support interface using Qt and evaluated its usability using the System Usability Scale (SUS).
+              </p>
+              <ul class="bullets">
+                <li><strong>Data and Feature Engineering:</strong> 
+                  Analyzed neonatal registry data and reduced 16 candidate variables to 8 predictive features using wrapper-based feature selection.
+                </li>
+                <li><strong>Model Development:</strong> 
+                  Compared four machine learning algorithms to identify the most suitable approach for early IVH risk prediction.
+                </li>
+                <li><strong>Decision Support and Usability Evaluation:</strong> 
+                  Developed a Qt-based desktop application and assessed its usability using the SUS questionnaire.
+                </li>
+              </ul>
+            </div>
+
+
+            <!-- Results -->
+            <div class="sec">
+              <h3 class="sec-title">Results</h3>
+              <ul class="bullets">
+                <li><strong>XGBoost:</strong> Achieved the highest overall accuracy of 83%.</li>
+                <li><strong>Logistic Regression:</strong> Achieved the highest sensitivity of 81% and AUC of 0.843.</li>
+                <li><strong>Usability:</strong> The developed system also achieved an acceptable usability score based on the SUS evaluation.</li>
+                <li><strong>Limitations:</strong> Results are limited by the small sample size and potential selection bias in the neonatal registry data.</li>
+              </ul>
+            </div>
+
+          
+        </div>
+      </section>
+
+
+    </div>
+  </main>
+  <footer class="site-footer" id="site-footer"><div class="wrap">© 2026 Amir Deghatipour — All rights reserved.</div></footer>
+  <script src="assets/js/config.js?v=4"></script>
+  <script src="assets/js/main.js?v=7"></script>
+</body>
+</html>

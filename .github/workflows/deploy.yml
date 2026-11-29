@@ -1,0 +1,71 @@
+# Runs on every push to "main": builds the site, checks it, and publishes it to GitHub Pages.
+# One-time setup: repository Settings -> Pages -> Build and deployment -> Source: "GitHub Actions".
+name: Check and publish
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:        # lets you run it by hand from the "Actions" tab
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0     # full history: needed so sitemap.xml gets the real "last changed" dates
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # Creates the "dist" folder: sitemap.xml with correct dates + automatic ?v= codes
+      - name: Build
+        run: node tools/build.mjs
+
+      # Looks for mistakes in the HTML (unclosed tags, duplicate ids, missing alt, ...). Stops the publish if it finds any.
+      - name: Check HTML
+        run: npx --yes html-validate@10 --config tools/htmlvalidate.json "dist/**/*.html"
+
+      # Looks for broken links to files inside the site (images, CSS, JS, other pages, CV...).
+      # It only warns (does not stop the publish), so a missing picture does not block you.
+      # To make it strict, change "fail: false" to "fail: true".
+      - name: Check internal links and files
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --offline --root-dir "${{ github.workspace }}/dist" --no-progress "dist/**/*.html"
+          fail: false
+
+      # Looks for dead links to other websites (DOI, Coursera, LinkedIn, ...). Warning only: some sites
+      # (LinkedIn) block robots, so they are accepted when they answer 403/429/999.
+      - name: Check external links (warning only)
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --no-progress --accept "200..=299,403,429,999" --max-retries 2 --timeout 20 --exclude "mailto:" "dist/**/*.html"
+          fail: false
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
